@@ -1,0 +1,77 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Thu Jul 17 22:12:35 2025
+[*]
+[dumpfile] "/mnt/e/Documents/ceRV32/dump/soc_dump.vhd"
+[dumpfile_mtime] "Thu Jul 17 22:03:33 2025"
+[dumpfile_size] 11567
+[savefile] "/mnt/e/Documents/ceRV32/dump/pre-merge.gtkw"
+[timestart] 343200
+[size] 1908 1017
+[pos] -1 -1
+*-15.032973 377700 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] soc_tb.
+[treeopen] soc_tb.uut.
+[treeopen] soc_tb.uut.core.
+[sst_width] 214
+[signals_width] 273
+[sst_expanded] 1
+[sst_vpaned_height] 288
+@28
+soc_tb.uut.clk
+soc_tb.uut.rst_b
+soc_tb.uut.core.irq_master_i
+@22
+soc_tb.uut.flash.flash_addr_i[26:0]
+soc_tb.uut.core.pc_r[31:0]
+soc_tb.uut.core.instr_r[31:0]
+soc_tb.uut.core.state[3:0]
+soc_tb.uut.core.mem_addr_o[31:0]
+@28
+soc_tb.uut.core.mem_rstb_o
+@22
+soc_tb.uut.core.mem_mask_o[3:0]
+soc_tb.uut.core.mem_data_i[31:0]
+soc_tb.uut.core.store_mask[3:0]
+soc_tb.uut.core.mem_mask_o[3:0]
+soc_tb.uut.core.rd_id[4:0]
+soc_tb.uut.core.I_imm[31:0]
+soc_tb.uut.core.alu_out[31:0]
+soc_tb.uut.core.rd_wb_data[31:0]
+@28
+soc_tb.uut.core.rd_wb_en
+soc_tb.uut.RX.rx_i
+@22
+soc_tb.uut.RX.data_o[7:0]
+@28
+soc_tb.uut.RX.rx_done
+@22
+soc_tb.uut.intc_irq_bus[7:0]
+@28
+soc_tb.uut.intc_irq_master
+@22
+soc_tb.uut.core.load_data[31:0]
+@28
+soc_tb.uut.core.is_store
+soc_tb.uut.core.is_csrrw
+soc_tb.uut.core.csr_write_en
+@22
+soc_tb.uut.core.rs1_id[4:0]
+soc_tb.uut.core.rs1_r[31:0]
+soc_tb.uut.core.rs2_id[4:0]
+soc_tb.uut.core.rs2_r[31:0]
+soc_tb.uut.core.rs2_r[31:0]
+soc_tb.uut.core.alu_add[31:0]
+soc_tb.uut.core.alu_s1[31:0]
+soc_tb.uut.core.alu_s2[31:0]
+@28
+soc_tb.uut.UART_RX_i
+soc_tb.uut.UART_TX_o
+@22
+soc_tb.uut.core.csr_wdata[31:0]
+@28
+soc_tb.uut.core.csr_write_en
+@22
+soc_tb.uut.core.loadstore_addr[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
